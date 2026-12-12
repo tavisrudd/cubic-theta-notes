@@ -1,5 +1,5 @@
 {
-  "content_sha256": "bc889ef133969bb3db28de16072bec86de321d9ed303ca0a1e5cfa6db2b1234a",
+  "content_sha256": "c62dad0babfd845ae5492f52d3f9a9ab03f25a9723cd640f5fac560f39e8871f",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,7 +44,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "5b2eb99e4c29033dfb0ce592f111713469fef2d9011c822c0d6aff64e11639cb",
+      "sha256": "6ab3352a25377afb614a95ca0e86411fb56ac9da091af90bd4e876e7f109ff0d",
       "source_blob": null
     },
     {
@@ -624,31 +624,31 @@
       "source_blob": "18b9ba95daf7fe58773738d36f4a6839ef03b790"
     },
     {
-      "bytes": 717499,
+      "bytes": 718596,
       "mode": "100644",
       "path": "visual_proof/cubic-guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "98d6189d21e8b5ac0a6f35e5b315d19a3a174463f62682719a692ba5acdabaa8",
-      "source_blob": "89e5610c863db8223f466416f88916f7b65a3a2a"
+      "sha256": "fb2aead4f72e0459386b7efa9e35dd7fad85e3dfd2724b4afb83d1d023b963b8",
+      "source_blob": "091499ca8855e07c88c4ef75720087c4cf5d6356"
     },
     {
-      "bytes": 30871,
+      "bytes": 31201,
       "mode": "100644",
       "path": "visual_proof/cubic-guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "1a49dcc05cf5d66946da1a297087cabe1dff1f630d49e1dc7497c21752a9aec1",
-      "source_blob": "4da8d07c15b836e472a491ebec9d82ac75f62eb3"
+      "sha256": "63e2408f986bbf059d517522bcbdaf4e34fa364f22391704d858d8467695f7cd",
+      "source_blob": "16498774cd10e8b15f9081a93ac6b35a1335f965"
     },
     {
-      "bytes": 207894,
+      "bytes": 230944,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "acb900bfa92348a075e2046c0e9ec2f400c5f5533df1eb68782f271c19b9992c",
-      "source_blob": "13056b0f2bb0d3a9d42992aa21b991eb5cf7cbcb"
+      "sha256": "754853717a93ff3454f455616b84dfb618c547197bd5e94804f5e5fe5dc61309",
+      "source_blob": "31cba563b2859f45f628139eef4243fc75f143c9"
     },
     {
       "bytes": 303823,
@@ -714,13 +714,13 @@
       "source_blob": "cce0d922f010b22510fef64f1295d1c90814af43"
     },
     {
-      "bytes": 396407,
+      "bytes": 418874,
       "mode": "100644",
       "path": "visual_proof/pages/page-9.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "4ef13c775db6834c02ebe5d2e6daccd24b8ed4e75d84aeceb1188c94c80b2236",
-      "source_blob": "d384b48b827547e37808d728a62e5325ff28d72c"
+      "sha256": "a384c2436c1e066cef3bac7dfef7e07f3bfd19b54e2ea40315384e89920c6447",
+      "source_blob": "fd1c26b3827d03af86d5fe0430a9509dd960085a"
     }
   ],
   "github": "tavisrudd/cubic-theta-notes",
